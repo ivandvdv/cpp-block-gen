@@ -1,0 +1,33 @@
+{
+  "name": "cpp-block-gen",
+  "displayName": "CppBlockGen",
+  "description": "Генерация вложенных блоков C++ (for, while, if, do) из коротких команд",
+  "version": "1.0.0",
+  "publisher": "ivan-davydov",
+  "author": "Давыдов Иван, M3117",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "main": "./extension.js",
+  "activationEvents": [],
+  "contributes": {
+    "commands": [
+      {
+        "command": "cppBlockGen.generate",
+        "title": "CppBlockGen: Развернуть блок"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "cppBlockGen.generate",
+        "key": "ctrl+alt+g",
+        "mac": "cmd+alt+g",
+        "when": "editorTextFocus"
+      }
+    ]
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  }
+}
